@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizado": "2026-11-18",
+  "atualizado": "2026-12-07",
   "objetivos": [
     {
       "id": "sync-afazeres",
@@ -13,7 +13,8 @@
         { "id": "af-campanhas-nov-dez", "titulo": "Campanhas de novembro e dezembro + deixar posts prontos", "horas": 1 },
         { "id": "af-portfolio-segunda", "titulo": "Portfólio da aula de segunda-feira", "horas": 1 },
         { "id": "af-sanso-formulario", "titulo": "Sanso Tattoo: formulário com perguntas", "horas": 1, "feito": true },
-        { "id": "af-sanso-whatsapp", "titulo": "Sanso Tattoo: textinho pra mandar no WhatsApp", "horas": 1 }
+        { "id": "af-sanso-whatsapp", "titulo": "Sanso Tattoo: textinho pra mandar no WhatsApp", "horas": 1 },
+        { "id": "af-oratoria", "titulo": "Treinar comunicação e oratória", "horas": 2 }
       ]
     }
   ]
